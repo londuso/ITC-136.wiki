@@ -5,5 +5,6 @@ This script will use three variables to display the current location of the user
  we used Sudo -l to display the priveleges of the user
 we used **top -U** to display the processes the user is running.
 
+https://github.com/londuso/ITC-136/blob/master/whereami.sh
 
 
